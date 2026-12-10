@@ -72,9 +72,9 @@ struct HearingProfileView: View {
     }
 
     private func openAirPodsHearingSettings() {
-        if let btURL = URL(string: "App-Prefs:root=Bluetooth"),
-           UIApplication.shared.canOpenURL(btURL) {
-            UIApplication.shared.open(btURL)
+        if let rootURL = URL(string: "App-Prefs:"),
+           UIApplication.shared.canOpenURL(rootURL) {
+            UIApplication.shared.open(rootURL)
         } else if let settingsURL = URL(string: UIApplication.openSettingsURLString) {
             UIApplication.shared.open(settingsURL)
         }
