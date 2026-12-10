@@ -12,10 +12,10 @@ Non-sense는 오감(Sense) 중 시각, 또는 시각과 청각 모두에 어려�
 
 ## 리서치 및 설계 근거 (Research & Design Rationale)
 
-### 1. 현장 인터뷰 — 밀알복지재단 헬렌켈러센터
+### 1. 인터뷰 — 밀알복지재단 헬렌켈러센터
 - 보행 중 여러 사물을 동시에 읽어주는 과도한 소리와, 방향이나 상태마다 횟수를 외워야 하는 복잡한 진동 패턴은 실제 거리에서 큰 부담이 됩니다.
 - 잔존 청력으로 주변을 파악하는 보행자에게 지속적인 이어폰 출력은 오히려 위험할 수 있습니다.
-- 이를 반영해 소리는 어떤 위험 사물인지 구분하는 역할을 전담하되 안전할 때는 침묵을 유지하고, Apple Watch 진동은 복잡한 패턴을 없애 가장 위험한 상황일 때만 ON/OFF로 울리도록 단순화했습니다.
+- 이를 반영해 안전할 때는 소리를 내지 않고 위험한 사물을 구분할 때만 음성과 비프음을 전달하며, Apple Watch 진동은 위험 신호에 맞춰 직관적인 ON/OFF 알림으로 설계했습니다.
 
 ### 2. 시각·저시력자 접근성 논문 참고
 - 고시인성·고대비 설계 (Ming et al., 2021; Lindner et al., 1996; 한국디지털콘텐츠학회, 2022): 어두운 배경 위 고대비 컬러(노랑, 흰색, 하늘색)를 사용해 시인성을 확보했습니다.
@@ -97,10 +97,10 @@ Although this began as a team studio project, we are releasing it as an open-sou
 
 ## Research & Design Rationale
 
-### 1. Field Interview — Milal Welfare Foundation Helen Keller Center
+### 1. Interview — Milal Welfare Foundation Helen Keller Center
 - Continuous narration of every nearby object and vibration patterns that require memorization create heavy cognitive load while walking.
 - For users who rely on residual hearing to stay aware of their surroundings, constant audio output can be dangerous.
-- In response, audio is used solely to identify hazards and stays silent when safe, while Apple Watch haptics are simplified to a binary ON/OFF alert triggered only for top-priority dangers.
+- In response, audio stays silent when the path is safe and speaks or beeps only to identify hazards, while Apple Watch haptics use a simple ON/OFF alert for critical dangers.
 
 ### 2. Academic Research on Low-Vision Accessibility
 - High-Contrast Visuals (Ming et al., 2021; Lindner et al., 1996; J.DCS, 2022): High-contrast yellow, white, and sky-blue accents over a dark background.
