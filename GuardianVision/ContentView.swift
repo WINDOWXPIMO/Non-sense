@@ -206,7 +206,7 @@ private struct HomeScreenView: View {
         .padding(.bottom, 20)
         .background(BrandTheme.bg.ignoresSafeArea())
         .onAppear {
-            UISpeechHelper.shared.say("가디언 비전입니다. 왼쪽은 시각장애인용, 오른쪽은 시청각장애인용이며, 아래 노란 버튼을 1초간 길게 누르면 보행 안내를 시작합니다.")
+            UISpeechHelper.shared.say("넌센스입니다. 왼쪽은 시각장애인용, 오른쪽은 시청각장애인용이며, 아래 노란 버튼을 1초간 길게 누르면 보행 안내를 시작합니다.")
         }
     }
 }
