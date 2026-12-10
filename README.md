@@ -70,8 +70,8 @@ Non-sense는 오감(Sense) 중 시각, 또는 시각과 청각 모두에 어려�
 
 ## 만든 사람들 (Team JCJ)
 
-- 전민혁 (@WINDOWXPIMO) — 기획, iOS/watchOS 개발, CoreML 온디바이스 파이프라인 및 공간음향·접근성 UX 설계
-- 최지혁 (@kyle031837) — 제품·웨어러블 컨셉 및 리서치 협업
+- 전민혁 (@WINDOWXPIMO) — 기획, iOS/watchOS 개발 및 UX 설계
+- 최지혁 (@kyle031837) — 제품·웨어러블 제작 및 리서치 협업
 - 정용진 (@dragonj5487) — 비주얼·콘텐츠 및 리서치 협업
 
 ---
@@ -155,8 +155,8 @@ Although this began as a team studio project, we are releasing it as an open-sou
 
 ## Contributors (Team JCJ)
 
-- Minhyeok Jeon (@WINDOWXPIMO) — Concept, iOS/watchOS development, CoreML pipeline, spatial audio & accessibility UX
-- Jihyeok Choi (@kyle031837) — Product/wearable concept & research collaboration
+- Minhyeok Jeon (@WINDOWXPIMO) — Planning, iOS/watchOS development & UX design
+- Jihyeok Choi (@kyle031837) — Product/wearable prototyping & research collaboration
 - Yongjin Jung (@dragonj5487) — Visual design & research collaboration
 
 ---
