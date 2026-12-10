@@ -90,8 +90,12 @@ final class AudioHapticManager: NSObject, ObservableObject, WCSessionDelegate {
         if speak, !synthesizer.isSpeaking, now.timeIntervalSince(lastSpeechTime) >= 2.5 {
             lastSpeechTime = now
             let utter = AVSpeechUtterance(string: primary.label)
-            utter.voice = AVSpeechSynthesisVoice(language: "ko-KR")
-            utter.rate = 0.55
+            let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "ko-KR" }
+            utter.voice = voices.first(where: { $0.quality == .premium })
+                ?? voices.first(where: { $0.quality == .enhanced })
+                ?? AVSpeechSynthesisVoice(language: "ko-KR")
+            utter.rate = 0.53
+            utter.pitchMultiplier = 1.03
             synthesizer.speak(utter)
         }
     }

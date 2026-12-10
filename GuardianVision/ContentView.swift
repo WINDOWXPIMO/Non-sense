@@ -40,8 +40,12 @@ private final class UISpeechHelper {
             synth.stopSpeaking(at: .immediate)
         }
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: "ko-KR")
-        utterance.rate = 0.52
+        let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "ko-KR" }
+        utterance.voice = voices.first(where: { $0.quality == .premium })
+            ?? voices.first(where: { $0.quality == .enhanced })
+            ?? AVSpeechSynthesisVoice(language: "ko-KR")
+        utterance.rate = 0.51
+        utterance.pitchMultiplier = 1.03
         synth.speak(utterance)
     }
 }
