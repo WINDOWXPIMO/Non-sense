@@ -15,10 +15,24 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "3916B8A430B4035100DC5203"
+               BuildableName = "Non-sense Watch App.app"
+               BlueprintName = "Non-sense Watch App"
+               ReferencedContainer = "container:Non-sense.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "3916B89330B4027400DC5203"
-               BuildableName = "GuardianVision.app"
-               BlueprintName = "GuardianVision"
-               ReferencedContainer = "container:GuardianVision.xcodeproj">
+               BuildableName = "Non-sense.app"
+               BlueprintName = "Non-sense"
+               ReferencedContainer = "container:Non-sense.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,10 +59,9 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "3916B89330B4027400DC5203"
-            BuildableName = "GuardianVision.app"
-            BlueprintName = "GuardianVision"
-            ReferencedContainer = "container:GuardianVision.xcodeproj">
+            BlueprintIdentifier = "3916B8A430B4035100DC5203"
+            BuildableName = "Non-sense Watch App.app"
+            ReferencedContainer = "container:Non-sense.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,10 +75,9 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "3916B89330B4027400DC5203"
-            BuildableName = "GuardianVision.app"
-            BlueprintName = "GuardianVision"
-            ReferencedContainer = "container:GuardianVision.xcodeproj">
+            BlueprintIdentifier = "3916B8A430B4035100DC5203"
+            BuildableName = "Non-sense Watch App.app"
+            ReferencedContainer = "container:Non-sense.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

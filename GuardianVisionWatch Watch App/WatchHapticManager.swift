@@ -80,15 +80,15 @@ final class WatchHapticManager: NSObject, ObservableObject, WCSessionDelegate, H
         }
     }
 
-    func session(_ session: WCSession, activationDidCompleteWith activationState: WCSessionActivationState, error: Error?) {}
+    nonisolated func session(_ session: WCSession, activationDidCompleteWith activationState: WCSessionActivationState, error: Error?) {}
 
-    func session(_ session: WCSession, didReceiveMessage message: [String : Any]) {
+    nonisolated func session(_ session: WCSession, didReceiveMessage message: [String : Any]) {
         let cue = message["cue"] as? String ?? "idle"
         let label = message["label"] as? String ?? cue
         let danger = message["isDanger"] as? Bool ?? (cue == "stop")
-        play(cue: cue, label: label, isDanger: danger)
+        Task { @MainActor in self.play(cue: cue, label: label, isDanger: danger) }
     }
 
-    func workoutSession(_ workoutSession: HKWorkoutSession, didChangeTo toState: HKWorkoutSessionState, from fromState: HKWorkoutSessionState, date: Date) {}
-    func workoutSession(_ workoutSession: HKWorkoutSession, didFailWithError error: Error) {}
+    nonisolated func workoutSession(_ workoutSession: HKWorkoutSession, didChangeTo toState: HKWorkoutSessionState, from fromState: HKWorkoutSessionState, date: Date) {}
+    nonisolated func workoutSession(_ workoutSession: HKWorkoutSession, didFailWithError error: Error) {}
 }

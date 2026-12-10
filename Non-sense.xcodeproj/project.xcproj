@@ -12,28 +12,28 @@
   },
   "files": [
     { "path": "GuardianVisionWatch-Watch-App-Info.plist" },
-    { "kind": "folder", "path": "GuardianVision", "target-membership": [ "GuardianVision" ] },
-    { "kind": "folder", "path": "GuardianVisionWatch Watch App", "target-membership": [ "GuardianVisionWatch Watch App" ] },
-    { "path": "crosswalk_traffic.mlpackage", "target-membership": [ "GuardianVision/compile-sources" ] },
-    { "path": "tactile_paving.mlpackage", "target-membership": [ "GuardianVision/compile-sources" ] },
-    { "path": "yolo11n.mlpackage", "target-membership": [ "GuardianVision/compile-sources" ] },
+    { "kind": "folder", "path": "GuardianVision", "target-membership": [ "Non-sense" ] },
+    { "kind": "folder", "path": "GuardianVisionWatch Watch App", "target-membership": [ "Non-sense Watch App" ] },
+    { "path": "crosswalk_traffic.mlpackage", "target-membership": [ "Non-sense/compile-sources" ] },
+    { "path": "tactile_paving.mlpackage", "target-membership": [ "Non-sense/compile-sources" ] },
+    { "path": "yolo11n.mlpackage", "target-membership": [ "Non-sense/compile-sources" ] },
     {
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/GuardianVision.app", "id": "3916B89430B4027400DC5203", "type": "wrapper.application", "index": false },
-        { "path": "<PRODUCTS>/GuardianVisionWatch Watch App.app", "id": "3916B8A530B4035200DC5203", "type": "wrapper.application", "index": false, "target-membership": [ { "build-phase": "GuardianVision/copy/Embed Watch Content", "header-preservation": "remove-on-copy" } ] },
+        { "path": "<PRODUCTS>/Non-sense.app", "id": "3916B89430B4027400DC5203", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/Non-sense Watch App.app", "id": "3916B8A530B4035200DC5203", "type": "wrapper.application", "index": false, "target-membership": [ { "build-phase": "Non-sense/copy/Embed Watch Content", "header-preservation": "remove-on-copy" } ] },
       ],
     },
   ],
   "targets": [
     {
-      "name": "GuardianVision",
+      "name": "Non-sense",
       "id": "3916B89330B4027400DC5203",
-      "product": "Products/GuardianVision.app",
+      "product": "Products/Non-sense.app",
       "product-type": "application",
       "dependencies": [
-        "GuardianVisionWatch Watch App",
+        "Non-sense Watch App",
       ],
       "build-phases": [
         "compile-sources",
@@ -49,7 +49,7 @@
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
-        "CODE_SIGN_ENTITLEMENTS": "GuardianVision/GuardianVision.entitlements",
+        "CODE_SIGN_ENTITLEMENTS": "GuardianVision/Non-sense.entitlements",
         "CODE_SIGN_IDENTITY": "Apple Development",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
@@ -82,9 +82,9 @@
         "TARGETED_DEVICE_FAMILY": "1,2",
       },
     }, {
-      "name": "GuardianVisionWatch Watch App",
+      "name": "Non-sense Watch App",
       "id": "3916B8A430B4035100DC5203",
-      "product": "Products/GuardianVisionWatch Watch App.app",
+      "product": "Products/Non-sense Watch App.app",
       "product-type": "application",
       "build-phases": [
         "compile-sources",
@@ -94,7 +94,7 @@
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
-        "CODE_SIGN_ENTITLEMENTS": "GuardianVisionWatch Watch App/GuardianVisionWatch Watch App.entitlements",
+        "CODE_SIGN_ENTITLEMENTS": "GuardianVisionWatch Watch App/Non-senseWatch Watch App.entitlements",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
         "DEVELOPMENT_TEAM": "GZ6789L954",
