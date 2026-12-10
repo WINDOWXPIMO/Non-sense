@@ -41,11 +41,13 @@ private final class UISpeechHelper {
         }
         let utterance = AVSpeechUtterance(string: text)
         let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "ko-KR" }
-        utterance.voice = voices.first(where: { $0.quality == .premium })
+        let selected = voices.first(where: { ($0.name.contains("Siri") || $0.identifier.lowercased().contains("siri")) && ($0.name.contains("2") || $0.gender == .female) })
+            ?? voices.first(where: { $0.name.contains("Siri") || $0.identifier.lowercased().contains("siri") })
+            ?? voices.first(where: { $0.quality == .premium })
             ?? voices.first(where: { $0.quality == .enhanced })
             ?? AVSpeechSynthesisVoice(language: "ko-KR")
+        utterance.voice = selected
         utterance.rate = 0.51
-        utterance.pitchMultiplier = 1.03
         synth.speak(utterance)
     }
 }
