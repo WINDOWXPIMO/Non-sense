@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct HearingProfileView: View {
     @ObservedObject var manager = HearingProfileManager.shared
@@ -12,13 +13,20 @@ struct HearingProfileView: View {
                         .font(.subheadline.bold())
                 }
 
-                Section("청력검사 데이터 불러오기") {
+                Section {
                     Button("🎧 Apple 건강 앱(AirPods Pro) 불러오기") {
                         manager.fetchFromHealthKit()
+                    }
+                    Button("⚙️ AirPods 청력 테스트 하러 가기") {
+                        openAirPodsHearingSettings()
                     }
                     Button("🧪 샘플 난청 데이터로 체험하기") {
                         manager.loadSampleHighFreqLoss()
                     }
+                } header: {
+                    Text("청력검사 데이터 불러오기")
+                } footer: {
+                    Text("AirPods 착용 후 설정 상단 'AirPods Pro' > 청력 건강 > 청력 테스트 받기에서 검사한 뒤 불러올 수 있어요.")
                 }
 
                 if !manager.points.isEmpty {
@@ -60,6 +68,15 @@ struct HearingProfileView: View {
                     Button("닫기") { dismiss() }
                 }
             }
+        }
+    }
+
+    private func openAirPodsHearingSettings() {
+        if let btURL = URL(string: "App-Prefs:root=Bluetooth"),
+           UIApplication.shared.canOpenURL(btURL) {
+            UIApplication.shared.open(btURL)
+        } else if let settingsURL = URL(string: UIApplication.openSettingsURLString) {
+            UIApplication.shared.open(settingsURL)
         }
     }
 
