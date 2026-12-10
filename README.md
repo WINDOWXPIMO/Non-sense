@@ -74,7 +74,7 @@
 
 - **전민혁** ([@WINDOWXPIMO](https://github.com/WINDOWXPIMO)) — 기획, iOS/watchOS 개발, CoreML 온디바이스 파이프라인 및 공간음향·접근성 UX 설계
 - **최지혁** ([@kyle031837](https://github.com/kyle031837)) — 제품·웨어러블 컨셉 및 리서치 협업
-- **정용진** — 비주얼·콘텐츠 및 리서치 협업
+- **정용진** ([@dragon5487](https://github.com/dragon5487)) — 비주얼·콘텐츠 및 리서치 협업
 
 ---
 
@@ -156,7 +156,7 @@ Furthermore, most existing mobility-aid apps rely heavily on continuous voice na
 
 - **Minhyeok Jeon** ([@WINDOWXPIMO](https://github.com/WINDOWXPIMO)) — Concept, iOS/watchOS development, CoreML pipeline, spatial audio & accessibility UX
 - **Jihyeok Choi** ([@kyle031837](https://github.com/kyle031837)) — Product/wearable concept & research collaboration
-- **Yongjin Jung** — Visual design & research collaboration
+- **Yongjin Jung** ([@dragon5487](https://github.com/dragon5487)) — Visual design & research collaboration
 
 ---
 
